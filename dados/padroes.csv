@@ -1,0 +1,17 @@
+﻿Padrão,Nome,Momento,Situação,Problema,Estudos,Códigos dos estudos
+P1,A aula que você já tem,Antes da aula,Publicado,"A escola precisa trabalhar Computação, mas a grade não ganhou nenhuma aula nova, e o assunto vai ficando para depois.",7,C01 C02 C19 C82 C104 C121 C155
+P2,Do roteiro ao teste,Antes da aula,Publicado,Preparar uma atividade de Pensamento Computacional exige tempo quando os materiais disponíveis trazem apenas orientações gerais.,10,C01 C02 C07 C15 C17 C41 C64 C109 C121 C154
+P3,Começar do nível da turma,Antes da aula,Publicado,"Uma mesma atividade pode exigir conhecimentos de leitura, cálculo ou orientação que os alunos estão construindo em ritmos diferentes.",10,C22 C36 C41 C90 C106 C108 C117 C155 C165 C166
+P4,Aula que cabe,Antes da aula,Publicado,"A atividade não termina em uma aula, e a turma sai da sala sem chegar à conclusão.",8,C04 C17 C22 C41 C43 C114 C121 C160
+P5,Mesma aula sem máquina,Antes da aula,Publicado,A aula planejada para o computador não acontece porque a máquina ou a internet não estão disponíveis.,12,C01 C15 C95 C104 C108 C131 C138 C142 C154 C155 C165 C166
+P6,Parceiro na escola,Antes da aula,Publicado,"Entre a ideia para a aula e sua aplicação, podem surgir dúvidas sobre a ferramenta ou a atividade sem que haja apoio disponível naquele momento.",5,C10 C19 C64 C110 C126
+P7,Tema da vida do aluno,Antes da aula,Candidato não publicado,"Os alunos fazem a atividade de Computação por obrigação, porque não veem relação entre ela e a vida deles.",4,C10 C22 C127 C142
+P8,Retomar antes de avançar,Durante a aula,Candidato não publicado,"Entre uma aula e outra, a turma esquece o que foi feito, e quem faltou chega sem saber do que se trata.",5,C01 C108 C110 C114 C159
+P9,Resolva em voz alta,Durante a aula,Publicado,"Em uma tarefa nova, vários alunos pedem a mesma orientação sobre como começar.",8,C03 C27 C54 C90 C106 C108 C127 C134
+P10,Algoritmo antes da máquina,Durante a aula,Publicado,"O aluno sabe seguir instruções, mas não consegue escrever uma sequência que outra pessoa execute sem perguntar nada.",8,C06 C22 C90 C110 C146 C149 C161 C165
+P11,Máquina compartilhada,Durante a aula,Candidato não publicado,"A escola tem computadores, mas não para todos, e quem fica sem o mouse passa a aula só olhando.",4,C106 C113 C127 C161
+P12,Papel para cada um,Durante a aula,Candidato não publicado,"No trabalho em grupo, um ou dois alunos fazem tudo, e os demais ficam sem ter o que fazer.",3,C113 C117 C164
+P13,Errar e tentar de novo,Durante a aula,Candidato não publicado,"Quando a primeira tentativa falha, o aluno desiste, apaga tudo ou espera o professor dar a resposta.",5,C17 C108 C146 C165 C168
+P14,Perguntar em vez de responder,Durante a aula,Publicado,"Quando vários alunos pedem ajuda ao mesmo tempo, pode sobrar pouco tempo para investigar com cada um o que aconteceu.",4,C81 C121 C164 C169
+P15,Colega como monitor,Durante a aula,Publicado,"Alguns alunos terminam cedo, enquanto outros precisam de ajuda para avançar na mesma atividade.",8,C36 C88 C90 C104 C110 C117 C134 C164
+P16,Turma mostra o que fez,Depois da aula,Candidato não publicado,"O projeto de computação termina, ninguém olha o resultado, e o professor não sabe o que cada aluno aprendeu.",5,C90 C111 C117 C126 C142

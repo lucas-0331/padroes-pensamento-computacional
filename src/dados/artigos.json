@@ -1,0 +1,416 @@
+{
+ "C01": {
+  "id": "C01",
+  "talvez": false,
+  "titulo": "Computação e Eu: Uma Proposta de Educação em Computação para o Sexto Ano do Ensino Fundamental II",
+  "autores": "Santana, Araújo, Bittencourt",
+  "ano": 2019,
+  "veiculo": "Anais do Workshop sobre Educação em Computação (WEI)",
+  "doi": "10.5753/wei.2019.6613"
+ },
+ "C02": {
+  "id": "C02",
+  "talvez": false,
+  "titulo": "Promovendo a Sensibilização de Alunos do 9º Ano do Ensino Fundamental com as Habilidades do Pensamento Computacional (PC) por meio de HQs",
+  "autores": "Catojo, Lima, Nunes",
+  "ano": 2023,
+  "veiculo": "Anais do XXXIV Simpósio Brasileiro de Informática na Educação (SBIE 2023)",
+  "doi": "10.5753/sbie.2023.234423"
+ },
+ "C03": {
+  "id": "C03",
+  "talvez": false,
+  "titulo": "O ensino de pensamento computacional por meio de jogos desplugados e olimpíadas científicas: um relato de experiência nos anos finais do ensino fundamental",
+  "autores": "Lopes, Santana, Braga",
+  "ano": 2020,
+  "veiculo": "Anais do  Workshop sobre Educação em Computação (WEI 2020)",
+  "doi": "10.5753/wei.2020.11137"
+ },
+ "C04": {
+  "id": "C04",
+  "talvez": false,
+  "titulo": "Pensamento computacional para alunos do ensino fundamental de escolas públicas em uma cidade de pequeno porte - um relato e análise de experiência",
+  "autores": "Santos, Bittencourt, Dias, Santana",
+  "ano": 2019,
+  "veiculo": "Anais do XXV Workshop de Informática na Escola (WIE 2019)",
+  "doi": "10.5753/cbie.wie.2019.296"
+ },
+ "C06": {
+  "id": "C06",
+  "talvez": false,
+  "titulo": "Desenvolvendo o Pensamento Computacional em estudantes da rede pública de ensino em Luziânia-GO, com apoio do projeto Oficinas 4.0",
+  "autores": "Geraldes, Afonseca, Santos, Sousa, Silva",
+  "ano": 2023,
+  "veiculo": "Anais do XXIX Workshop de Informática na Escola (WIE 2023)",
+  "doi": "10.5753/wie.2023.232971"
+ },
+ "C07": {
+  "id": "C07",
+  "talvez": false,
+  "titulo": "Desenvolvimento do Pensamento Computacional de Estudantes da Educação Básica com MIT App Inventor",
+  "autores": "Joaquim, Pimentel, Silva, Bittencourt",
+  "ano": 2023,
+  "veiculo": "Anais do XXIX Workshop de Informática na Escola (WIE 2023)",
+  "doi": "10.5753/wie.2023.234474"
+ },
+ "C10": {
+  "id": "C10",
+  "talvez": false,
+  "titulo": "Uma Análise da Emergência de Pensamento Computacional em Práticas de Desenvolvimento de Jogos Digitais na Educação do Campo",
+  "autores": "França, Pontual Falcão, Peres, Morais",
+  "ano": 2021,
+  "veiculo": "Anais do I Simpósio Brasileiro de Educação em Computação (EDUCOMP 2021)",
+  "doi": "10.5753/educomp.2021.14476"
+ },
+ "C15": {
+  "id": "C15",
+  "talvez": false,
+  "titulo": "Formação Continuada de Professores em Pensamento Computacional: Um Relato de Experiência do Programa Norte-rio-grandense de Pensamento Computacional",
+  "autores": "Bulcão, Madeira, Guimarães, Sousa",
+  "ano": 2021,
+  "veiculo": "Anais do I Simpósio Brasileiro de Educação em Computação (EDUCOMP 2021)",
+  "doi": "10.5753/educomp.2021.14488"
+ },
+ "C17": {
+  "id": "C17",
+  "talvez": false,
+  "titulo": "Desmistificando o Pensamento Computacional: relato de um workshop para Professores da Educação Básica",
+  "autores": "Santana, Santini, Penteado, Kikuti, Martimiano, Colanzi, Pinheiro, Amaral",
+  "ano": 2024,
+  "veiculo": "Anais do XXXII Workshop sobre Educação em Computação (WEI 2024)",
+  "doi": "10.5753/wei.2024.2290"
+ },
+ "C19": {
+  "id": "C19",
+  "talvez": false,
+  "titulo": "Estudo sobre um curso de formação em Pensamento Computacional para professores do ensino básico das áreas de Matemática e Informática",
+  "autores": "Barros, Reategui, Teixeira",
+  "ano": 2021,
+  "veiculo": "Anais Estendidos do X Congresso Brasileiro de Informática na Educação (CBIE 2021)",
+  "doi": "10.5753/wcbie.2021.219010"
+ },
+ "C22": {
+  "id": "C22",
+  "talvez": false,
+  "titulo": "Desenvolvendo o Pensamento Computacional de Meninas através de Histórias",
+  "autores": "França, Saburido, Dias",
+  "ano": 2021,
+  "veiculo": "Anais do XXXII Simpósio Brasileiro de Informática na Educação (SBIE 2021)",
+  "doi": "10.5753/sbie.2021.216837"
+ },
+ "C27": {
+  "id": "C27",
+  "talvez": false,
+  "titulo": "Um StoryBot como apoio a processos de autoaprendizagem através de desafios lógicos matemático-computacionais e valorização cultural",
+  "autores": "Pessoa, Martins, Martins, Guimarães, Freitas",
+  "ano": 2021,
+  "veiculo": "Anais do XXXII Simpósio Brasileiro de Informática na Educação (SBIE 2021)",
+  "doi": "10.5753/sbie.2021.218636"
+ },
+ "C36": {
+  "id": "C36",
+  "talvez": false,
+  "titulo": "Pensamento Computacional Inclusivo - como ensinar a resolução de problemas de forma prática para alunos surdos",
+  "autores": "Goudinho, Braz, Pinto",
+  "ano": 2022,
+  "veiculo": "Anais do I Workshop de Pensamento Computacional e Inclusão (WPCI 2022)",
+  "doi": "10.5753/wpci.2022.226559"
+ },
+ "C41": {
+  "id": "C41",
+  "talvez": false,
+  "titulo": "Estudo do uso de pensamento computacional e história de mulheres na computação para incentivar meninas nas áreas de computação e relacionadas",
+  "autores": "Laranjeira, Bezerra",
+  "ano": 2023,
+  "veiculo": "Anais Estendidos do XIV Congresso Brasileiro de Software: Teoria e Prática (CBSoft Estendido 2023)",
+  "doi": "10.5753/cbsoft_estendido.2023.235751"
+ },
+ "C43": {
+  "id": "C43",
+  "talvez": false,
+  "titulo": "Concepção e Validação de um Jogo Digital para Avaliar Habilidades de Pensamento Computacional",
+  "autores": "Nipo, Rodrigues, França",
+  "ano": 2024,
+  "veiculo": "Anais Estendidos do XIII Congresso Brasileiro de Informática na Educação (CBIE 2024)",
+  "doi": "10.5753/cbie_estendido.2024.243448"
+ },
+ "C54": {
+  "id": "C54",
+  "talvez": false,
+  "titulo": "Desenvolvimento e Avaliação de um Jogo de Tabuleiro para Ensinar o Conceito de Algoritmos na Educação Básica",
+  "autores": "Gresse von Wangenheim, Medeiros, Missfeldt Filho, Petri, Pinheiro, Ferreira, Hauck",
+  "ano": 2019,
+  "veiculo": "Revista Brasileira de Informática na Educação",
+  "doi": "10.5753/rbie.2019.27.03.310"
+ },
+ "C64": {
+  "id": "C64",
+  "talvez": false,
+  "titulo": "Inteligência Artificial para o desenvolvimento do Pensamento Computacional no Ensino Fundamental",
+  "autores": "Joaquim, Silva, Ribeiro",
+  "ano": 2026,
+  "veiculo": "Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026)",
+  "doi": "10.5753/sbceb.2026.20732"
+ },
+ "C81": {
+  "id": "C81",
+  "talvez": false,
+  "titulo": "Resolução de problemas em robótica educacional: possibilidades de desenvolvimento das habilidades do pensamento computacional na Educação Básica",
+  "autores": "Rossi, Aragón",
+  "ano": 2023,
+  "veiculo": "Anais do XXIX Workshop de Informática na Escola (WIE 2023)",
+  "doi": "10.5753/wie.2023.235310"
+ },
+ "C82": {
+  "id": "C82",
+  "talvez": false,
+  "titulo": "Uma Prática Investigativa com Dobraduras ancorada no Pensamento Computacional e na Abstração Reflexionante",
+  "autores": "Bona, Rocha, Basso",
+  "ano": 2023,
+  "veiculo": "Anais do XXIX Workshop de Informática na Escola (WIE 2023)",
+  "doi": "10.5753/wie.2023.234378"
+ },
+ "C88": {
+  "id": "C88",
+  "talvez": false,
+  "titulo": "O protagonismo de estudantes da Educação Básica a partir do desenvolvimento de aplicativos para smartphone",
+  "autores": "Medeiros, Wangenheim, Hauck",
+  "ano": 2021,
+  "veiculo": "Perspectiva",
+  "doi": "10.5007/2175-795x.2021.e66049"
+ },
+ "C90": {
+  "id": "C90",
+  "talvez": false,
+  "titulo": "Pensamento Computacional para alunos do ensino básico do sertão baiano",
+  "autores": "Santana, Santos",
+  "ano": 2021,
+  "veiculo": "Anais do XXVII Workshop de Informática na Escola (WIE 2021)",
+  "doi": "10.5753/wie.2021.217174"
+ },
+ "C95": {
+  "id": "C95",
+  "talvez": false,
+  "titulo": "Abordagem Desplugada para o Estímulo do Pensamento Computacional de Estudantes do Ensino Fundamental com Histórias em Quadrinhos",
+  "autores": "Santos, Nunes",
+  "ano": 2019,
+  "veiculo": "Anais do XXV Workshop de Informática na Escola (WIE 2019)",
+  "doi": "10.5753/cbie.wie.2019.570"
+ },
+ "C104": {
+  "id": "C104",
+  "talvez": false,
+  "titulo": "Pensamento Computacional e Cubo Mágico: uma abordagem desplugada e lúdica para o Ensino Fundamental II",
+  "autores": "Silva, Ribas",
+  "ano": 2026,
+  "veiculo": "Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026)",
+  "doi": "10.5753/sbceb.2026.20159"
+ },
+ "C106": {
+  "id": "C106",
+  "talvez": false,
+  "titulo": "Entre blocos e cartões: uma intervenção para o desenvolvimento do Pensamento Computacional no ensino fundamental",
+  "autores": "da Silva, Melo, Tavares, Pessoa, Pires",
+  "ano": 2026,
+  "veiculo": "Anais do XXXII Workshop de Informática na Escola (WIE 2026)",
+  "doi": "10.5753/wie.2026.28306"
+ },
+ "C108": {
+  "id": "C108",
+  "talvez": false,
+  "titulo": "Computação Desplugada como Metodologia para o Ensino de Computação no Ensino Fundamental Anos Finais",
+  "autores": "Coelho, Silva",
+  "ano": 2026,
+  "veiculo": "Revista Brasileira de Informática na Educação",
+  "doi": "10.5753/rbie.2026.7541"
+ },
+ "C109": {
+  "id": "C109",
+  "talvez": false,
+  "titulo": "Programação e Pensamento Computacional na Educação Básica: Relato de Experiência do Programa CODE",
+  "autores": "Figueiredo, Costa, Ricarte, Nery e Silva, Castro, Cavalcanti",
+  "ano": 2026,
+  "veiculo": "Anais do XXXIV Workshop sobre Educação em Computação (WEI 2026)",
+  "doi": "10.5753/wei.2026.22468"
+ },
+ "C110": {
+  "id": "C110",
+  "talvez": false,
+  "titulo": "Oficinas de programação de jogos para o desenvolvimento do pensamento computacional em contexto inclusivo com estudantes com TEA",
+  "autores": "Garcia, Oresotu, Beder, Otsuka",
+  "ano": 2026,
+  "veiculo": "Anais do XXXII Workshop de Informática na Escola (WIE 2026)",
+  "doi": "10.5753/wie.2026.27064"
+ },
+ "C114": {
+  "id": "C114",
+  "talvez": false,
+  "titulo": "A influência da Robótica Computacional, utilizando kits LEGO education Spike Prime (LESP) no Ensino Fundamental II, na disciplina de Geografia das Escolas do Município de Camboriú",
+  "autores": "Mota, Mota",
+  "ano": 2026,
+  "veiculo": "Anais do II Workshop de Inovação, Desenvolvimento, Educação e Inclusão com Ações Maker (IDEIA 2026)",
+  "doi": "10.5753/ideia.2026.20261"
+ },
+ "C117": {
+  "id": "C117",
+  "talvez": false,
+  "titulo": "Do Desplugado ao Arduino: Práticas de Ensino de Computação para Superação da Exclusão Digital em Escola Pública",
+  "autores": "Forrati, Velaski, Nascimento, Pereira, Santiago, Stochero, Machado, Pereira",
+  "ano": 2026,
+  "veiculo": "Anais do XXXII Workshop de Informática na Escola (WIE 2026)",
+  "doi": "10.5753/wie.2026.28295"
+ },
+ "C121": {
+  "id": "C121",
+  "talvez": false,
+  "titulo": "\"O Jogo é a Prova!\": um relato sobre o uso de jogo educacional articulado ao raciocínio computacional nos Anos Finais do Ensino Fundamental",
+  "autores": "Ferreira da Silva, De Souza Matos, Zabot, Oliveira Mota Dias, Oliveira dos Santos",
+  "ano": 2025,
+  "veiculo": "Revista Brasileira de Informática na Educação",
+  "doi": "10.5753/rbie.2025.3323"
+ },
+ "C126": {
+  "id": "C126",
+  "talvez": false,
+  "titulo": "Projeto Robótica Educacional na Escola de Tempo Integral de Parauapebas – PA",
+  "autores": "Rezende",
+  "ano": 2025,
+  "veiculo": "Anais do II Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2025)",
+  "doi": "10.5753/sbceb.2025.5778"
+ },
+ "C127": {
+  "id": "C127",
+  "talvez": false,
+  "titulo": "Avaliação Pratica das Metodologias Tradicional e Maker no Ensino da Robótica Educacional em Escolas Públicas de Cachoeira do Sul/RS",
+  "autores": "Oliveira, Vargas",
+  "ano": 2025,
+  "veiculo": "RENOTE",
+  "doi": "10.22456/1679-1916.145045"
+ },
+ "C131": {
+  "id": "C131",
+  "talvez": false,
+  "titulo": "Atividades Desplugadas na Escola: a Importância de Levar o Pensamento Computacional de Maneira Concreta para a Educação Básica",
+  "autores": "Cecconello, Caruso, Bona, Kologeski",
+  "ano": 2024,
+  "veiculo": "Anais do XXX Workshop de Informática na Escola (WIE 2024)",
+  "doi": "10.5753/wie.2024.242485"
+ },
+ "C134": {
+  "id": "C134",
+  "talvez": false,
+  "titulo": "Desenvolver para Codificar: Projeto para o Ensino de Programação no Ensino Fundamental em Escolas Públicas",
+  "autores": "Ricarte, Silva, Castro, Figueiredo, Costa, Cavalcanti, Rebouças",
+  "ano": 2024,
+  "veiculo": "Anais do XXXV Simpósio Brasileiro de Informática na Educação (SBIE 2024)",
+  "doi": "10.5753/sbie.2024.244658"
+ },
+ "C138": {
+  "id": "C138",
+  "talvez": false,
+  "titulo": "Ensino de Pensamento Computacional para Alunos dos Anos Finais do Ensino Fundamental Utilizando Computação Desplugada e Pseudocódigo: estudo de caso na região Norte do Ceará",
+  "autores": "Ramos, Paula Júnior",
+  "ano": 2023,
+  "veiculo": "Anais do II Workshop de Pensamento Computacional e Inclusão (WPCI 2023)",
+  "doi": "10.5753/wpci.2023.236082"
+ },
+ "C142": {
+  "id": "C142",
+  "talvez": false,
+  "titulo": "Robótica educacional para alunos surdos da rede pública do município de Niterói",
+  "autores": "Goudinho, Braz, Pinto",
+  "ano": 2023,
+  "veiculo": "Anais do II Workshop de Pensamento Computacional e Inclusão (WPCI 2023)",
+  "doi": "10.5753/wpci.2023.236191"
+ },
+ "C146": {
+  "id": "C146",
+  "talvez": false,
+  "titulo": "Iniciação à robótica educacional com estudantes do 9º ano do Ensino Fundamental: um relato de experiência",
+  "autores": "Rossi, Aragón",
+  "ano": 2022,
+  "veiculo": "Anais do XXVIII Workshop de Informática na Escola (WIE 2022)",
+  "doi": "10.5753/wie.2022.225802"
+ },
+ "C149": {
+  "id": "C149",
+  "talvez": false,
+  "titulo": "Programação na resolução de problemas envolvendo polígonos regulares por meio do Scratch: uma experiência no ensino fundamental",
+  "autores": "Borges Quequi, Anversa Fioreze",
+  "ano": 2021,
+  "veiculo": "RENOTE",
+  "doi": "10.22456/1679-1916.121230"
+ },
+ "C154": {
+  "id": "C154",
+  "talvez": false,
+  "titulo": "Abrindo mentes com a computação desplugada: uma experiência com meninas de oitavo e nono anos",
+  "autores": "Passos, Huh, Cavalheiro, Gonçalves, Eler, Cubero, Peres",
+  "ano": 2020,
+  "veiculo": "Anais do  Women in Information Technology (WIT 2020)",
+  "doi": "10.5753/wit.2020.11287"
+ },
+ "C155": {
+  "id": "C155",
+  "talvez": false,
+  "titulo": "Experiência com atividades desplugadas do Code.org na disciplina de Língua Estrangeira de uma Escola Estadual",
+  "autores": "Sassi, Maciel, Pereira",
+  "ano": 2020,
+  "veiculo": "Anais do  Workshop sobre Educação em Computação (WEI 2020)",
+  "doi": "10.5753/wei.2020.11144"
+ },
+ "C160": {
+  "id": "C160",
+  "talvez": false,
+  "titulo": "Jogos Digitais como Estratégia para Desenvolver o Pensamento Computacional nos Anos Finais do Ensino Fundamental",
+  "autores": "Silva, Diniz, França",
+  "ano": 2019,
+  "veiculo": "Anais do IV Congresso sobre Tecnologias na Educação (Ctrl+e 2019)",
+  "doi": "10.5753/ctrle.2019.8914"
+ },
+ "C161": {
+  "id": "C161",
+  "talvez": false,
+  "titulo": "Um Relato de Experiência sobre o Uso do Pensamento Computacional para Potencializar o Ensino de Ciências na Rede Básica de Ensino",
+  "autores": "Almeida, Castro, Gadelha",
+  "ano": 2019,
+  "veiculo": "Anais do XXV Workshop de Informática na Escola (WIE 2019)",
+  "doi": "10.5753/cbie.wie.2019.657"
+ },
+ "C164": {
+  "id": "C164",
+  "talvez": false,
+  "titulo": "O serious game CodeCombat e o professor como mediadores da aprendizagem do pensamento computacional",
+  "autores": "Severgnini, Soares",
+  "ano": 2019,
+  "veiculo": "Anais do XXX Simpósio Brasileiro de Informática na Educação (SBIE 2019)",
+  "doi": "10.5753/cbie.sbie.2019.684"
+ },
+ "C165": {
+  "id": "C165",
+  "talvez": false,
+  "titulo": "Ensino da lógica de programação através da gamificação nos anos finais do ensino fundamental II na zona rural no município de Capitão Poço (Pará)",
+  "autores": "Aguiar, Menezes",
+  "ano": 2019,
+  "veiculo": "Anais do Workshop sobre Educação em Computação (WEI)",
+  "doi": "10.5753/wei.2019.6643"
+ },
+ "C166": {
+  "id": "C166",
+  "talvez": false,
+  "titulo": "Introdução a ciência da computação com computação desplugada no Ensino Fundamental II",
+  "autores": "Silva, Guimarães, Laurence",
+  "ano": 2019,
+  "veiculo": "Anais do XXV Workshop de Informática na Escola (WIE 2019)",
+  "doi": "10.5753/cbie.wie.2019.1059"
+ },
+ "C169": {
+  "id": "C169",
+  "talvez": false,
+  "titulo": "PROGRAMAÇÃO NO SCRATCH NO ENSINO FUNDAMENTAL: UMA POSSIBILIDADE PARA A CONSTRUÇÃO DE CONCEITOS MATEMÁTICOS",
+  "autores": "Silveira Corrêa, Rodrigues Notare",
+  "ano": 2019,
+  "veiculo": "RENOTE",
+  "doi": "10.22456/1679-1916.99484"
+ }
+}

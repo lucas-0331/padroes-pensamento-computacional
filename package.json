@@ -1,0 +1,22 @@
+{
+  "name": "padroes-pensamento-computacional",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PAEPC: Padrões de Apoio ao Ensino de Pensamento Computacional",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verificar": "node scripts/verificar-evidencias.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.44",
+    "vue-router": "^5.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.10",
+    "vite": "^8.3.5"
+  }
+}
